@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-11-30",
   "sources": {
     "archify": {
       "repository": "https://github.com/tt-a1i/archify",
@@ -26,7 +26,7 @@
     "diagram-design": {
       "repository": "https://github.com/cathrynlavery/diagram-design",
       "ref": "main",
-      "commit": "f2496acbde9f45ccb55c24d4f75210c8a1355df8",
+      "commit": "795eec47fd376e5dda0b9e056a49520060cd2f13",
       "mode": "methodology-snapshot",
       "path": "vendor/diagram-design"
     },
