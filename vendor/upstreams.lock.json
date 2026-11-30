@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-11-30",
   "sources": {
     "archify": {
       "repository": "https://github.com/tt-a1i/archify",
@@ -33,7 +33,7 @@
     "oh-my-mermaid": {
       "repository": "https://github.com/oh-my-mermaid/oh-my-mermaid",
       "ref": "main",
-      "commit": "38ccdb69298adec949177c92c88d6e3ddfb5bab7",
+      "commit": "8ea4fba9bdb8d8e3b90ac92b2246225cfd755a2e",
       "mode": "methodology-snapshot",
       "path": "vendor/oh-my-mermaid"
     }
