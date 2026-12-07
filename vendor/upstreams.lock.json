@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-12-07",
   "sources": {
     "archify": {
       "repository": "https://github.com/tt-a1i/archify",
@@ -12,7 +12,7 @@
     "architecture-diagram-skill": {
       "repository": "https://github.com/konraddzbik/architecture-diagram-skill",
       "ref": "main",
-      "commit": "e0e43282dd9c9a3482331e674b39d518c2239c29",
+      "commit": "7ae6a5e00331ac847f9488d1ad6af43fd5b179c8",
       "mode": "methodology-snapshot",
       "path": "vendor/architecture-diagram-skill"
     },
